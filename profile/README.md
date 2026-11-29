@@ -1,86 +1,108 @@
 <p align="center">
-  <img src="assets/logo.png" alt="DashyNMS logo" width="88" height="88">
+  <img src="assets/logo.png" alt="" width="96" height="96">
 </p>
 
 <h1 align="center">DashyNMS</h1>
 
 <p align="center">
   <strong>Your LibreNMS, wherever you are.</strong><br>
-  Know the moment something breaks, and deal with it from your desk or your pocket.
+  Check alerts, devices, maps, logs and health on Windows, macOS, Linux, iPhone, iPad or an MCP client.
 </p>
 
 <p align="center">
-  <a href="https://dashynms.pckp.net/">Website</a> ·
-  <a href="https://github.com/DashyNMS/desktop/releases">Desktop downloads</a> ·
+  <a href="https://dashynms.pckp.net/"><strong>Website</strong></a> ·
+  <a href="https://github.com/DashyNMS/desktop/releases/latest">Desktop downloads</a> ·
   <a href="https://dashynms.pckp.net/mobile/">Mobile</a> ·
+  <a href="https://dashynms.pckp.net/mcp/">MCP</a> ·
   <a href="https://dashynms.pckp.net/desktop/support/">Support</a>
 </p>
 
 ---
 
-DashyNMS brings your [LibreNMS](https://www.librenms.org/) server to your desktop and your phone. Sign in with an API token and it watches your network for you: what's down, what's alerting and why, without keeping a browser tab open.
+DashyNMS connects directly to your [LibreNMS](https://www.librenms.org/) server and puts alerts, devices, graphs, maps and logs on your desktop, on your phone and in your AI assistant. Sign in with your server address and an API token. You install nothing on your LibreNMS server, and you don't need to keep a browser tab open.
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>🖥️ <a href="https://github.com/DashyNMS/desktop">DashyNMS Desktop</a></h3>
-      <p>Version 2.0 development targets Windows, macOS and Linux, with native notifications and background monitoring. A full desktop UI for devices, alerts, alert rules, health and graphs.</p>
-      <p>
-        <a href="https://github.com/DashyNMS/desktop/releases"><b>Download</b></a> ·
-        <a href="https://dashynms.pckp.net/desktop/">Learn more</a> ·
-        <a href="https://dashynms.pckp.net/desktop/releases/">Release notes</a>
-      </p>
-    </td>
-    <td width="50%" valign="top">
-      <h3>📱 <a href="https://github.com/DashyNMS/mobile">DashyNMS Mobile</a></h3>
-      <p>Your network in your pocket. Alert notifications, home and lock screen widgets, and every device one tap away, for when you're on call or on site.</p>
-      <p>
-        <b>iPhone &amp; iPad:</b> coming soon ·
-        <b>Android:</b> later<br>
-        <a href="https://dashynms.pckp.net/mobile/">Learn more</a>
-      </p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" align="center">
-      <img src="assets/desktop-dashboard.png" alt="DashyNMS Desktop dashboard">
-    </td>
-    <td width="50%" align="center">
-      <img src="assets/mobile-dashboard.png" alt="DashyNMS Mobile dashboard" width="220">
-    </td>
-  </tr>
-  <tr>
-    <td colspan="2" valign="top">
-      <h3>🤖 <a href="https://github.com/DashyNMS/mcp">DashyNMS MCP</a></h3>
-      <p>Ask Claude, or any other MCP client, about your network: "what's alerting?", "how is this switch doing?", "what changed on it since yesterday?". It only reads, and it redacts secrets before anything reaches the model. Runs from a small container image.</p>
-      <p>
-        <a href="https://github.com/DashyNMS/mcp#readme"><b>Learn more</b></a> ·
-        <a href="https://github.com/DashyNMS/mcp/pkgs/container/mcp">Container image</a> ·
-        <b>Status:</b> early
-      </p>
-    </td>
-  </tr>
-</table>
+No server to hand? Open [DashyNMS Desktop](https://github.com/DashyNMS/desktop) or [DashyNMS Mobile](https://github.com/DashyNMS/mobile) and choose **Try the demo** on the sign-in screen to explore an example network.
 
-## Privacy and connections
+## DashyNMS Desktop
 
-Connect to your own LibreNMS server. Optional Graylog, Unimus and Intelligence
-features have separate settings. Error and usage sharing is opt-in; each app's
-privacy policy explains what is shared.
+For Windows, macOS and Linux. DashyNMS Desktop sits in your notification area or menu bar, notifies you when an alert fires or clears, and lets you acknowledge alerts straight from the notification on Windows, macOS and supported Linux desktops.
+
+Open the app for a customisable dashboard, full device detail, an alert rule and template editor, and Network Search to trace an IP or MAC address to its switch port. You also get network and geographical maps, Health sensor views, graphs, LibreNMS and Graylog logs with CSV export, and Unimus configuration backups. Built-in Intelligence answers network questions using your own ChatGPT plan or Codex, Claude Code, GitHub Copilot or Gemini, with read-only tools.
+
+<p>
+  <a href="https://github.com/DashyNMS/desktop/releases/latest"><strong>Download</strong></a> ·
+  <a href="https://dashynms.pckp.net/desktop/">Website</a> ·
+  <a href="https://github.com/DashyNMS/desktop/blob/main/docs/guide/README.md">User guide</a> ·
+  <a href="https://dashynms.pckp.net/desktop/releases/">Release notes</a>
+</p>
+
+![The DashyNMS Desktop dashboard: live alerts, alert and device counts, pinned sensors, a traffic graph, pinned and recently viewed devices, top interfaces and the event log](assets/desktop-dashboard.png)
+
+## DashyNMS Mobile
+
+For iPhone and iPad, with Android to follow. Mobile 2.0 builds are in TestFlight, and test builds are on [GitHub Releases](https://github.com/DashyNMS/mobile/releases).
+
+Check down devices, filter and acknowledge alerts with a note, put devices into maintenance, rediscover a device, or open an SSH or Telnet session from the device page. Arrange your own dashboard, add home screen and lock screen widgets, set per-rule notification filters and quiet hours, and trace addresses with Network Search. On iPhone and iPad with Apple Intelligence on iOS or iPadOS 26 and later, on-device Intelligence answers questions using read-only lookups against your server. When you lose signal or your VPN drops, the app opens to what it last saw and catches up when your server answers.
+
+<p>
+  <a href="https://dashynms.pckp.net/mobile/#get"><strong>Get the app</strong></a> ·
+  <a href="https://dashynms.pckp.net/mobile/">Website</a> ·
+  <a href="https://github.com/DashyNMS/mobile/blob/main/docs/guide/README.md">User guide</a> ·
+  <a href="https://dashynms.pckp.net/mobile/releases/">Release notes</a>
+</p>
+
+<p align="center">
+  <img src="assets/mobile-dashboard.png" alt="DashyNMS Mobile dashboard on iPhone showing alert counts, device counts and items needing attention" width="250">&nbsp;
+  <img src="assets/mobile-alerts.png" alt="DashyNMS Mobile alerts list with critical, warning and acknowledged alerts, including an acknowledgement note" width="250">&nbsp;
+  <img src="assets/mobile-intelligence.png" alt="DashyNMS Mobile Intelligence answering which devices are currently unreachable with three down devices, their addresses and locations" width="250">
+</p>
+
+## DashyNMS MCP
+
+For Claude Desktop, Claude Code, Codex, VS Code, Cursor and any other MCP client. Ask "What's alerting right now?", "How is the core switch doing?" or "What changed on this firewall since yesterday?". Your assistant answers from live LibreNMS data, Graylog logs, Unimus config diffs, built-in DashyNMS help and your own reference runbooks.
+
+Every tool is read-only. The server redacts secrets before anything reaches the model, caps result sizes, logs every tool call to a JSON audit trail and serves encrypted last-known answers when LibreNMS is unreachable. Run the 45 MB Docker image or a standalone binary for Windows, macOS or Linux, over stdio or shared Streamable HTTP with per-person bearer tokens.
+
+<p>
+  <a href="https://github.com/DashyNMS/mcp#get-it"><strong>Get it</strong></a> ·
+  <a href="https://dashynms.pckp.net/mcp/">Website</a> ·
+  <a href="https://github.com/DashyNMS/mcp/pkgs/container/mcp">Container image</a> ·
+  <a href="https://dashynms.pckp.net/mcp/releases/">Release notes</a>
+</p>
+
+<p align="center">
+  <img src="assets/mcp-chat-alerts.svg" width="560" alt="An example MCP conversation: asked what is alerting right now, the assistant calls active_alerts, lists three critical alerts on edge-rtr-02, ups-dc-a and fw-01, and suggests checking the UPS first">
+</p>
+
+## One engine for all three
+
+- **Works with your existing server.** You install nothing on your LibreNMS server. Sign in on LibreNMS 26.4 or later over HTTPS, paste an API token, or scan the QR code in DashyNMS Desktop to sign in DashyNMS Mobile.
+- **Consistent results everywhere.** Desktop, Mobile and MCP share [DashyNMS Core](https://github.com/DashyNMS/core) and [DashyNMS sensor definitions](https://github.com/DashyNMS/sensor-definitions), so alerts, health ratings, graphs and neighbours match across every client.
+- **Acknowledge once.** Acknowledge an alert on your phone or at your desk and your team sees it in LibreNMS and in every DashyNMS app.
+
+## Private by design
+
+DashyNMS talks directly to your own LibreNMS server. It contacts Graylog, Unimus or an Intelligence provider only if you configure them. There is no DashyNMS account, no advertising and no tracking.
+
+- **Local token storage.** Desktop stores your API token in your operating system's credential store, Mobile keeps it in the device keychain and MCP reads it from your local environment.
+- **Opt-in diagnostics.** Error reports and usage data stay off until you turn them on.
+- **Full policies.** Read the privacy policies for [Desktop](https://dashynms.pckp.net/desktop/privacy/), [Mobile](https://dashynms.pckp.net/mobile/privacy/) and [MCP](https://dashynms.pckp.net/mcp/privacy/).
 
 ## Repositories
 
 | Repository | What's in it |
 | --- | --- |
-| [**desktop**](https://github.com/DashyNMS/desktop) | The Windows, macOS and Linux app, installers and docs |
-| [**mobile**](https://github.com/DashyNMS/mobile) | The iOS and Android app, with widgets |
-| [**mcp**](https://github.com/DashyNMS/mcp) | The read-only MCP server for AI assistants (.NET), and its container image |
-| [**core**](https://github.com/DashyNMS/core) | The shared .NET library behind all three: the LibreNMS client, alerting, graphs and more |
-| [**sensor-definitions**](https://github.com/DashyNMS/sensor-definitions) | The Sensor Definitions pack to allow conversion from State Value to Readable Value |
+| [**desktop**](https://github.com/DashyNMS/desktop) | The Windows, macOS and Linux app, installers and user guide |
+| [**mobile**](https://github.com/DashyNMS/mobile) | The iOS and Android app, widgets and user guide |
+| [**mcp**](https://github.com/DashyNMS/mcp) | The read-only MCP server for AI assistants, container image and standalone binaries |
+| [**core**](https://github.com/DashyNMS/core) | The shared .NET library behind all three: LibreNMS, Graylog and Unimus clients, alerting, graphs, Network Search and demo network |
+| [**sensor-definitions**](https://github.com/DashyNMS/sensor-definitions) | Shared catalogue that translates numeric LibreNMS sensor states into readable labels and status colours |
 | [**website**](https://github.com/DashyNMS/website) | Source for [dashynms.pckp.net](https://dashynms.pckp.net/) |
 
 ## Get involved
 
-Found a bug or have an idea? Open an issue on the [desktop](https://github.com/DashyNMS/desktop/issues), [mobile](https://github.com/DashyNMS/mobile/issues), [mcp](https://github.com/DashyNMS/mcp/issues) or [core](https://github.com/DashyNMS/core/issues) repository. Building it yourself? Start with the desktop [developer guide](https://github.com/DashyNMS/desktop/blob/main/docs/DEVELOPMENT.md).
+Found a bug or have an idea? Open an issue on [desktop](https://github.com/DashyNMS/desktop/issues), [mobile](https://github.com/DashyNMS/mobile/issues), [mcp](https://github.com/DashyNMS/mcp/issues), [core](https://github.com/DashyNMS/core/issues), [sensor-definitions](https://github.com/DashyNMS/sensor-definitions/issues) or [website](https://github.com/DashyNMS/website/issues). Building it yourself? Start with the [desktop developer guide](https://github.com/DashyNMS/desktop/blob/main/docs/DEVELOPMENT.md).
 
-<sub>DashyNMS is an independent project and isn't affiliated with or endorsed by LibreNMS.</sub>
+---
+
+<sub>DashyNMS is an independent project and isn't affiliated with LibreNMS, Graylog, Unimus or Anthropic. LibreNMS, Graylog, Unimus and Claude are trademarks of their respective owners.</sub>
