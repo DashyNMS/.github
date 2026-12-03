@@ -10,11 +10,11 @@
 </p>
 
 <p align="center">
-  <a href="https://dashynms.pckp.net/"><strong>Website</strong></a> ·
+  <a href="https://dashynms.net/"><strong>Website</strong></a> ·
   <a href="https://github.com/DashyNMS/desktop/releases/latest">Desktop downloads</a> ·
-  <a href="https://dashynms.pckp.net/mobile/">Mobile</a> ·
-  <a href="https://dashynms.pckp.net/mcp/">MCP</a> ·
-  <a href="https://dashynms.pckp.net/desktop/support/">Support</a>
+  <a href="https://dashynms.net/mobile/">Mobile</a> ·
+  <a href="https://dashynms.net/mcp/">MCP</a> ·
+  <a href="https://dashynms.net/desktop/support/">Support</a>
 </p>
 
 ---
@@ -31,9 +31,9 @@ Open the app for a customisable dashboard, full device detail, an alert rule and
 
 <p>
   <a href="https://github.com/DashyNMS/desktop/releases/latest"><strong>Download</strong></a> ·
-  <a href="https://dashynms.pckp.net/desktop/">Website</a> ·
+  <a href="https://dashynms.net/desktop/">Website</a> ·
   <a href="https://github.com/DashyNMS/desktop/blob/main/docs/guide/README.md">User guide</a> ·
-  <a href="https://dashynms.pckp.net/desktop/releases/">Release notes</a>
+  <a href="https://dashynms.net/desktop/releases/">Release notes</a>
 </p>
 
 ![The DashyNMS Desktop dashboard: live alerts, alert and device counts, pinned sensors, a traffic graph, pinned and recently viewed devices, top interfaces and the event log](assets/desktop-dashboard.png)
@@ -45,10 +45,10 @@ For iPhone and iPad, with Android to follow. Mobile 2.0 builds are in TestFlight
 Check down devices, filter and acknowledge alerts with a note, put devices into maintenance, rediscover a device, or open an SSH or Telnet session from the device page. Arrange your own dashboard, add home screen and lock screen widgets, set per-rule notification filters and quiet hours, and trace addresses with Network Search. On iPhone and iPad with Apple Intelligence on iOS or iPadOS 26 and later, on-device Intelligence answers questions using read-only lookups against your server. When you lose signal or your VPN drops, the app opens to what it last saw and catches up when your server answers.
 
 <p>
-  <a href="https://dashynms.pckp.net/mobile/#get"><strong>Get the app</strong></a> ·
-  <a href="https://dashynms.pckp.net/mobile/">Website</a> ·
+  <a href="https://dashynms.net/mobile/#get"><strong>Get the app</strong></a> ·
+  <a href="https://dashynms.net/mobile/">Website</a> ·
   <a href="https://github.com/DashyNMS/mobile/blob/main/docs/guide/README.md">User guide</a> ·
-  <a href="https://dashynms.pckp.net/mobile/releases/">Release notes</a>
+  <a href="https://dashynms.net/mobile/releases/">Release notes</a>
 </p>
 
 <p align="center">
@@ -65,9 +65,9 @@ Every tool is read-only. The server redacts secrets before anything reaches the 
 
 <p>
   <a href="https://github.com/DashyNMS/mcp#get-it"><strong>Get it</strong></a> ·
-  <a href="https://dashynms.pckp.net/mcp/">Website</a> ·
+  <a href="https://dashynms.net/mcp/">Website</a> ·
   <a href="https://github.com/DashyNMS/mcp/pkgs/container/mcp">Container image</a> ·
-  <a href="https://dashynms.pckp.net/mcp/releases/">Release notes</a>
+  <a href="https://dashynms.net/mcp/releases/">Release notes</a>
 </p>
 
 <p align="center">
@@ -86,7 +86,7 @@ DashyNMS talks directly to your own LibreNMS server. It contacts Graylog, Unimus
 
 - **Local token storage.** Desktop stores your API token in your operating system's credential store, Mobile keeps it in the device keychain and MCP reads it from your local environment.
 - **Opt-in diagnostics.** Error reports and usage data stay off until you turn them on.
-- **Full policies.** Read the privacy policies for [Desktop](https://dashynms.pckp.net/desktop/privacy/), [Mobile](https://dashynms.pckp.net/mobile/privacy/) and [MCP](https://dashynms.pckp.net/mcp/privacy/).
+- **Full policies.** Read the privacy policies for [Desktop](https://dashynms.net/desktop/privacy/), [Mobile](https://dashynms.net/mobile/privacy/) and [MCP](https://dashynms.net/mcp/privacy/).
 
 ## Repositories
 
@@ -97,7 +97,7 @@ DashyNMS talks directly to your own LibreNMS server. It contacts Graylog, Unimus
 | [**mcp**](https://github.com/DashyNMS/mcp) | The read-only MCP server for AI assistants, container image and standalone binaries |
 | [**core**](https://github.com/DashyNMS/core) | The shared .NET library behind all three: LibreNMS, Graylog and Unimus clients, alerting, graphs, Network Search and demo network |
 | [**sensor-definitions**](https://github.com/DashyNMS/sensor-definitions) | Shared catalogue that translates numeric LibreNMS sensor states into readable labels and status colours |
-| [**website**](https://github.com/DashyNMS/website) | Source for [dashynms.pckp.net](https://dashynms.pckp.net/) |
+| [**website**](https://github.com/DashyNMS/website) | Source for [dashynms.net](https://dashynms.net/) |
 
 ## Get involved
 
