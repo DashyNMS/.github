@@ -10,7 +10,7 @@ Report vulnerabilities privately through the affected repository:
 - [Sensor definitions](https://github.com/DashyNMS/sensor-definitions/security/advisories/new)
 
 For shared automation or community files in this repository, email
-[dashynms@pckp.net](mailto:dashynms@pckp.net). Use synthetic reproduction data
+[support@dashynms.net](mailto:support@dashynms.net). Use synthetic reproduction data
 and exclude credentials and customer network details. We aim to acknowledge
 reports within five working days and keep you informed while investigating.
 
