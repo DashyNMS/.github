@@ -95,11 +95,14 @@ class DefaultMilestoneTests(unittest.TestCase):
                 metadata.assign_unscheduled("example/project", 7)
         api.assert_called_once()
 
-    def test_only_issue_creation_can_run_the_write_job(self):
+    def test_only_issues_created_without_a_milestone_can_run_the_write_job(self):
         workflow = yaml.safe_load((Path(__file__).resolve().parents[2] /
                                    ".github/workflows/issue-metadata.yml").read_text())
         job = workflow["jobs"]["default-milestone"]
-        self.assertEqual(job["if"], "github.event_name == 'issues' && github.event.action == 'opened'")
+        # The opened payload is immutable: a later removal must not make an
+        # initially scheduled issue eligible for the defaulting job.
+        self.assertEqual(job["if"], "github.event_name == 'issues' && "
+                         "github.event.action == 'opened' && github.event.issue.milestone == null")
         self.assertEqual(workflow["permissions"]["issues"], "read")
         self.assertEqual(job["permissions"]["issues"], "write")
         validate = workflow["jobs"]["validate"]

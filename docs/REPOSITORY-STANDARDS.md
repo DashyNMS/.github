@@ -160,7 +160,10 @@ gh api "repos/$REPOSITORY/issues/$ISSUE_NUMBER" | python3 scripts/issue_metadata
 ```
 
 The **Issue metadata** workflow defaults missing milestones only on issue
-creation, then checks the current metadata. Only the creation-time job has
+creation, then checks the current metadata. An issue must have no milestone in
+both the original opened event and the live issue to qualify. This preserves a
+deliberate removal made before a queued run starts when the issue was created
+with a milestone. Only the creation-time job has
 `issues: write`; validation remains read-only. It fetches the live issue before
 writing to preserve milestones assigned while the run queued. Subsequent events,
 including removal, reassignment, reopening, transfer and manual checks, only
