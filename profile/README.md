@@ -40,12 +40,12 @@ Open the app for a customisable dashboard, full device detail, an alert rule and
 
 ## DashyNMS Mobile
 
-For iPhone and iPad, with Android to follow. Mobile 2.0 builds are in TestFlight, and test builds are on [GitHub Releases](https://github.com/DashyNMS/mobile/releases).
+For iPhone and iPad on the [App Store](https://apps.apple.com/app/dashynms/id6761732613), with Android to follow. Android test builds are on [GitHub Releases](https://github.com/DashyNMS/mobile/releases).
 
 Check down devices, filter and acknowledge alerts with a note, put devices into maintenance, rediscover a device, or open an SSH or Telnet session from the device page. Arrange your own dashboard, add home screen and lock screen widgets, set per-rule notification filters and quiet hours, and trace addresses with Network Search. On iPhone and iPad with Apple Intelligence on iOS or iPadOS 26 and later, on-device Intelligence answers questions using read-only lookups against your server. When you lose signal or your VPN drops, the app opens to what it last saw and catches up when your server answers.
 
 <p>
-  <a href="https://dashynms.net/mobile/#get"><strong>Get the app</strong></a> ·
+  <a href="https://apps.apple.com/app/dashynms/id6761732613"><strong>Get it on the App Store</strong></a> ·
   <a href="https://dashynms.net/mobile/">Website</a> ·
   <a href="https://github.com/DashyNMS/mobile/blob/main/docs/guide/README.md">User guide</a> ·
   <a href="https://dashynms.net/mobile/releases/">Release notes</a>
