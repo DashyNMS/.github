@@ -106,7 +106,7 @@ def main():
         # A release pins other DashyNMS packages at their releases, not builds of them.
         # An app can go out ahead of them by naming its own version in
         # DashyNMSPrereleasePinsFor, so the exception ends when <Version> is raised.
-        props = Path("Directory.Build.props").read_text(encoding="utf-8")
+        props = re.sub(r"<!--.*?-->", "", Path("Directory.Build.props").read_text(encoding="utf-8"), flags=re.S)
         builds = re.findall(r"<(DashyNMS\w+Version)>[^<]*-[^<]*<", props)
         allowed = re.search(r"<DashyNMSPrereleasePinsFor>([^<]*)</DashyNMSPrereleasePinsFor>", props)
         if builds and not (allowed and allowed[1] == base):
