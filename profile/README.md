@@ -1,8 +1,6 @@
 <p align="center">
-  <img src="assets/logo.png" alt="" width="96" height="96">
+  <img src="assets/header.png" alt="DashyNMS logo surrounded by icons for network equipment" width="100%">
 </p>
-
-<h1 align="center">DashyNMS</h1>
 
 <p align="center">
   <strong>Your LibreNMS, wherever you are.</strong><br>
@@ -16,8 +14,6 @@
   <a href="https://dashynms.net/mcp/">MCP</a> ·
   <a href="https://dashynms.net/desktop/support/">Support</a>
 </p>
-
----
 
 DashyNMS connects directly to your [LibreNMS](https://www.librenms.org/) server and puts alerts, devices, graphs, maps and logs on your desktop, on your phone and in your AI assistant. Sign in with your server address and an API token. You install nothing on your LibreNMS server, and you don't need to keep a browser tab open.
 
@@ -77,7 +73,7 @@ Every tool is read-only. The server redacts secrets before anything reaches the 
 ## One engine for all three
 
 - **Works with your existing server.** You install nothing on your LibreNMS server. Sign in on LibreNMS 26.4 or later over HTTPS, paste an API token, or scan the QR code in DashyNMS Desktop to sign in DashyNMS Mobile.
-- **Consistent results everywhere.** Desktop, Mobile and MCP share [DashyNMS Core](https://github.com/DashyNMS/core) and [DashyNMS sensor definitions](https://github.com/DashyNMS/sensor-definitions), so alerts, health ratings, graphs and neighbours match across every client.
+- **Consistent results everywhere.** Desktop, Mobile and MCP share [DashyNMS Core](https://github.com/DashyNMS/core), [DashyNMS sensor definitions](https://github.com/DashyNMS/sensor-definitions) and [DashyNMS vulnerability definitions](https://github.com/DashyNMS/vulnerability-definitions), so alerts, health ratings, known CVEs, graphs and neighbours match across every client.
 - **Acknowledge once.** Acknowledge an alert on your phone or at your desk and your team sees it in LibreNMS and in every DashyNMS app.
 
 ## Private by design
@@ -97,11 +93,12 @@ DashyNMS talks directly to your own LibreNMS server. It contacts Graylog, Unimus
 | [**mcp**](https://github.com/DashyNMS/mcp) | The read-only MCP server for AI assistants, container image and standalone binaries |
 | [**core**](https://github.com/DashyNMS/core) | The shared .NET library behind all three: LibreNMS, Graylog and Unimus clients, alerting, graphs, Network Search and demo network |
 | [**sensor-definitions**](https://github.com/DashyNMS/sensor-definitions) | Shared catalogue that translates numeric LibreNMS sensor states into readable labels and status colours |
+| [**vulnerability-definitions**](https://github.com/DashyNMS/vulnerability-definitions) | Shared catalogue that matches device firmware to the identifiers used in the National Vulnerability Database, so the apps can look up known CVEs |
 | [**website**](https://github.com/DashyNMS/website) | Source for [dashynms.net](https://dashynms.net/) |
 
 ## Get involved
 
-Found a bug or have an idea? Open an issue on [desktop](https://github.com/DashyNMS/desktop/issues), [mobile](https://github.com/DashyNMS/mobile/issues), [mcp](https://github.com/DashyNMS/mcp/issues), [core](https://github.com/DashyNMS/core/issues), [sensor-definitions](https://github.com/DashyNMS/sensor-definitions/issues) or [website](https://github.com/DashyNMS/website/issues). Building it yourself? Start with the [desktop developer guide](https://github.com/DashyNMS/desktop/blob/main/docs/DEVELOPMENT.md).
+Found a bug or have an idea? Open an issue on [desktop](https://github.com/DashyNMS/desktop/issues), [mobile](https://github.com/DashyNMS/mobile/issues), [mcp](https://github.com/DashyNMS/mcp/issues), [core](https://github.com/DashyNMS/core/issues), [sensor-definitions](https://github.com/DashyNMS/sensor-definitions/issues), [vulnerability-definitions](https://github.com/DashyNMS/vulnerability-definitions/issues) or [website](https://github.com/DashyNMS/website/issues). Building it yourself? Start with the [desktop developer guide](https://github.com/DashyNMS/desktop/blob/main/docs/DEVELOPMENT.md).
 
 ---
 
