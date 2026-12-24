@@ -22,7 +22,7 @@ can be reused after the release it was made for. It does show features new in
 
 ## Alt text
 
-> DashyNMS on a desktop and a phone. Three devices go down, an alert is
+> DashyNMS on a desktop and a phone. A list grows from one alert to ten. One is
 > acknowledged on the phone and shows as acknowledged on the desktop. Then:
 > events marked on a traffic graph, firmware vulnerabilities, a weak optic, a
 > live network map, and an assistant listing the devices that are down.
