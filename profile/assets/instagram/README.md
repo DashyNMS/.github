@@ -10,7 +10,7 @@ can be reused after the release it was made for. It does show features new in
 
 ## Caption
 
-> One alert. Every screen.
+> Ten alerts. On your desk and in your pocket.
 >
 > DashyNMS puts your LibreNMS on Windows, macOS, Linux, iPhone and iPad, and in
 > the AI tools you already use. Acknowledge an alert on your phone and it's
