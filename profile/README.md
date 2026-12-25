@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/header.png" alt="DashyNMS logo surrounded by icons for network equipment" width="100%">
+  <img src="https://raw.githubusercontent.com/DashyNMS/.github/main/profile/assets/header.png" alt="DashyNMS logo surrounded by icons for network equipment" width="100%">
 </p>
 
 <p align="center">
@@ -32,7 +32,7 @@ Open the app for a customisable dashboard, full device detail, an alert rule and
   <a href="https://dashynms.net/desktop/releases/">Release notes</a>
 </p>
 
-![The DashyNMS Desktop dashboard: live alerts, alert and device counts, pinned sensors, a traffic graph, pinned and recently viewed devices, top interfaces and the event log](assets/desktop-dashboard.png)
+![The DashyNMS Desktop dashboard: live alerts, alert and device counts, pinned sensors, a traffic graph, pinned and recently viewed devices, top interfaces and the event log](https://raw.githubusercontent.com/DashyNMS/.github/main/profile/assets/desktop-dashboard.png)
 
 ## DashyNMS Mobile
 
@@ -48,9 +48,9 @@ Check down devices, filter and acknowledge alerts with a note, put devices into 
 </p>
 
 <p align="center">
-  <img src="assets/mobile-dashboard.png" alt="DashyNMS Mobile dashboard on iPhone showing alert counts, device counts and items needing attention" width="250">&nbsp;
-  <img src="assets/mobile-alerts.png" alt="DashyNMS Mobile alerts list with critical, warning and acknowledged alerts, including an acknowledgement note" width="250">&nbsp;
-  <img src="assets/mobile-intelligence.png" alt="DashyNMS Mobile Intelligence answering which devices are currently unreachable with three down devices, their addresses and locations" width="250">
+  <img src="https://raw.githubusercontent.com/DashyNMS/.github/main/profile/assets/mobile-dashboard.png" alt="DashyNMS Mobile dashboard on iPhone showing alert counts, device counts and items needing attention" width="250">&nbsp;
+  <img src="https://raw.githubusercontent.com/DashyNMS/.github/main/profile/assets/mobile-alerts.png" alt="DashyNMS Mobile alerts list with critical, warning and acknowledged alerts, including an acknowledgement note" width="250">&nbsp;
+  <img src="https://raw.githubusercontent.com/DashyNMS/.github/main/profile/assets/mobile-intelligence.png" alt="DashyNMS Mobile Intelligence answering which devices are currently unreachable with three down devices, their addresses and locations" width="250">
 </p>
 
 ## DashyNMS MCP
@@ -67,7 +67,7 @@ Every tool is read-only. The server redacts secrets before anything reaches the 
 </p>
 
 <p align="center">
-  <img src="assets/mcp-chat-alerts.svg" width="560" alt="An example MCP conversation: asked what is alerting right now, the assistant calls active_alerts, lists three critical alerts on edge-rtr-02, ups-dc-a and fw-01, and suggests checking the UPS first">
+  <img src="https://raw.githubusercontent.com/DashyNMS/.github/main/profile/assets/mcp-chat-alerts.svg" width="560" alt="An example MCP conversation: asked what is alerting right now, the assistant calls active_alerts, lists three critical alerts on edge-rtr-02, ups-dc-a and fw-01, and suggests checking the UPS first">
 </p>
 
 ## One engine for all three
